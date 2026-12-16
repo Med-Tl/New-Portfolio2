@@ -150,7 +150,7 @@ export const certifications: Certification[] = [
     date: 'July 06, 2025',
     description: 'Interactive cloud learning experience covering AWS fundamentals.',
     status: 'earned',
-    verifyUrl: 'https://www.credly.com',
+    verifyUrl: 'https://www.credly.com/badges/96f02239-d772-4d7d-969e-028413e7907b',
   },
   {
     title: 'Ultimate Terraform and OpenTofu',
@@ -158,7 +158,7 @@ export const certifications: Certification[] = [
     date: 'July 24, 2025',
     description: 'Practical training in Infrastructure as Code (IaC) using Terraform.',
     status: 'earned',
-    verifyUrl: 'https://www.udemy.com/certificate/UC-',
+    verifyUrl: 'https://www.udemy.com/certificate/UC-ece23408-2e66-460d-9392-b06a9620d1e5/',
   },
   {
     title: 'Introduction to Linux Forensics',
@@ -166,7 +166,7 @@ export const certifications: Certification[] = [
     date: 'February 27, 2025',
     description: 'Comprehensive introduction to Linux forensics techniques.',
     status: 'earned',
-    verifyUrl: 'https://www.udemy.com/certificate/UC-',
+    verifyUrl: 'https://www.udemy.com/certificate/UC-d20828d9-878b-4c56-82b8-4efea4cfe17c/',
   },
   {
     title: 'CCNA: Enterprise Networking, Security & Automation',
@@ -174,7 +174,7 @@ export const certifications: Certification[] = [
     date: 'December 4, 2024',
     description: 'Advanced networking concepts including design and security.',
     status: 'earned',
-    verifyUrl: 'https://www.credly.com',
+    verifyUrl: 'https://www.credly.com/badges/b2e6c143-5470-493a-b06d-f4b253f3a7aa',
   },
   {
     title: 'CCNA: Introduction to Networking',
@@ -182,7 +182,7 @@ export const certifications: Certification[] = [
     date: 'November 27, 2024',
     description: 'Fundamental networking concepts, protocols, and technologies.',
     status: 'earned',
-    verifyUrl: 'https://www.credly.com',
+    verifyUrl: 'https://www.credly.com/badges/387a9a9a-7b5b-4c86-87eb-6bf396f02c5b/linked_in_profile',
   },
   {
     title: 'Git and GitHub',
@@ -190,7 +190,7 @@ export const certifications: Certification[] = [
     date: 'November 9, 2024',
     description: 'Version control fundamentals and best practices.',
     status: 'earned',
-    verifyUrl: 'https://www.credly.com',
+    verifyUrl: 'https://learn.365datascience.com/certificates/CC-0437B90948/',
   },
   {
     title: 'Junior Cybersecurity Analyst Pathway',
@@ -198,7 +198,7 @@ export const certifications: Certification[] = [
     date: 'June 22, 2024',
     description: 'Cybersecurity fundamentals, threat analysis, and response.',
     status: 'earned',
-    verifyUrl: 'https://www.credly.com',
+    verifyUrl: 'https://www.credly.com/badges/a6694be5-cebc-41ee-85d6-152dc6a44910',
   },
   {
     title: 'KodeKloud Engineer – Docker (Level 1)',
@@ -207,7 +207,7 @@ export const certifications: Certification[] = [
     description:
       'Hands-on Docker certification covering container fundamentals, image creation, container lifecycle, and Docker-based workflows.',
     status: 'earned',
-    verifyUrl: 'https://kodekloud.com',
+    verifyUrl: 'https://engineer.kodekloud.com/certificate-verification/24ab5db1-3c2f-498b-a2c4-9263237b9cb7',
   },
   {
     title: 'KodeKloud Engineer – Jenkins (Level 1)',
@@ -216,7 +216,7 @@ export const certifications: Certification[] = [
     description:
       'Practical Jenkins certification focusing on CI/CD pipelines, job configuration, automation, and DevOps best practices.',
     status: 'earned',
-    verifyUrl: 'https://kodekloud.com',
+    verifyUrl: 'https://engineer.kodekloud.com/certificate-verification/e4dd2f14-7090-4043-bb99-387f61239f9a',
   },
 ];
 

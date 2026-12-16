@@ -16,7 +16,7 @@
 
 ## Visual design & UX direction
 
-- Background restored to the original network style (user rewound the aurora experiment): connected dots drifting over a slowly panning grid, reacting to cursor, with glowing blue/emerald orbs; aurora color fields and grain overlay fully removed. Aurora code exists in history if a middle ground (e.g., softer glow on dots) is ever wanted.
+- Background: connected dots drifting over a slowly panning grid, reacting to cursor, with glowing blue/emerald orbs (aurora/grain experiment was rewound; code exists in history if a middle ground is ever wanted).
 - Interactive cards (skills, projects, certifications, testimonials) lift, glow, tilt on hover; skill progress bars animate fill + shimmer on scroll into view.
 - Hero has typewriter effect cycling job titles plus a live animated terminal card; "Open to Work" pulsing badges in navbar, hero, contact.
 - Technical Arsenal: each skill item has its own Lucide icon that scales on hover; three-column grid for five groups.
@@ -33,10 +33,12 @@
 - Projects include "Sécurité Offensive & Défensive (SOC/SOAR)" — SIEM (Wazuh), IDS/IPS (Suricata), SOAR, n8n automation, CyberOps, pentesting (Kali Linux, Metasploit, OWASP ZAP), pfSense, access hardening.
 - Skills expanded with "Networking & Infrastructure" group (GNS3, EVE-NG, VPN, DHCP); Windows Server + Active Directory in Cloud & Systems.
 - Content data centralized in data modules (skills, projects) so additions are one-file edits.
+- Certification "Verify Credential" links now point to real issuer URLs for 8 earned certs (Credly for AWS Cloud Practitioner, both CCNAs, Junior Cybersecurity Analyst; Udemy for Terraform/OpenTofu and Linux Forensics; 365DataScience for Git/GitHub; KodeKloud verification pages for Docker and Jenkins Level 1). AWS Cloud Practitioner Essentials (in progress) intentionally has no link yet.
+- An earlier bulk edit briefly merged the "Introduction to Linux Forensics" entry into the Terraform one; fixed and verified with type check.
 
 ## Open questions & assumptions
 
-- Certifications: "Verify Credential" links point to issuer credentials (URLs to confirm/attach).
+- AWS Cloud Practitioner Essentials: credential URL to be supplied when completed.
 - Contact details (email, social handles) hardcoded from provided info; may need updating.
 - Resume is a Google Drive view link; user may later prefer direct download or embedded PDF.
 - Testimonials: moderation before publishing not implemented — awaiting user preference; real recommendations to be collected.
