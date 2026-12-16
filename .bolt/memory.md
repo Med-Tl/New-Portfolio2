@@ -6,7 +6,7 @@
 - Audience: recruiters, hiring managers, potential clients evaluating DevOps/cloud skills.
 - Sections: Hero, About, Skills ("Technical Arsenal", 5 groups with % levels and per-skill icons), Certifications (10, earned/in-progress badges, verify links), Projects (9 case studies with tech chips), Contact (form + socials), Testimonials, Footer.
 - Contact form persists messages to a database (messages table, write-only for visitors).
-- Testimonials: section between Contact and footer where colleagues/clients leave recommendations — name, role/company, 5-star rating, message; stored in a testimonials table with server-side validation (rating range, text length); only published entries readable.
+- Testimonials: colleagues/clients leave recommendations — name, role/company, 5-star rating, message; stored in a testimonials table with server-side validation (rating range, text length); only published entries readable.
 
 ## Brand personality & voice
 
@@ -16,7 +16,7 @@
 
 ## Visual design & UX direction
 
-- Background replaced (per user: avoid generic "AI particle network" look; wants human, lively color): aurora-style backdrop of six large color fields (coral, amber, emerald, sky, rose, turquoise) drifting on winding paths, breathing in size, leaning toward cursor like ink in water; fine film-grain overlay for hand-made feel; dark veils for text contrast; rendered at low resolution and smoothed up for performance. Intensity/speed/palette tunable on request.
+- Background restored to the original network style (user rewound the aurora experiment): connected dots drifting over a slowly panning grid, reacting to cursor, with glowing blue/emerald orbs; aurora color fields and grain overlay fully removed. Aurora code exists in history if a middle ground (e.g., softer glow on dots) is ever wanted.
 - Interactive cards (skills, projects, certifications, testimonials) lift, glow, tilt on hover; skill progress bars animate fill + shimmer on scroll into view.
 - Hero has typewriter effect cycling job titles plus a live animated terminal card; "Open to Work" pulsing badges in navbar, hero, contact.
 - Technical Arsenal: each skill item has its own Lucide icon that scales on hover; three-column grid for five groups.
@@ -26,7 +26,7 @@
 ## Decisions, constraints & rationale
 
 - Contact messages stored server-side rather than mailto, so leads aren't lost.
-- Testimonials are auto-published on submission (no moderation queue yet); moderation is a known possible future switch.
+- Testimonials are auto-published on submission (no moderation queue yet).
 - Sample testimonial rows were cleared from the database on user request; empty state shows a friendly "be the first to leave one" prompt.
 - Visitor counter uses an atomic server-side increment keyed to page loads so rapid refreshes don't inflate it; counts page loads, not unique visitors.
 - Resume button opens the user's Google Drive resume link in a new tab.
@@ -39,6 +39,6 @@
 - Certifications: "Verify Credential" links point to issuer credentials (URLs to confirm/attach).
 - Contact details (email, social handles) hardcoded from provided info; may need updating.
 - Resume is a Google Drive view link; user may later prefer direct download or embedded PDF.
-- Testimonials: moderation before publishing not implemented — awaiting user preference; table currently empty of samples; real recommendations to be collected.
+- Testimonials: moderation before publishing not implemented — awaiting user preference; real recommendations to be collected.
 - Visitor counter semantics (page loads vs. unique visitors) may need revisiting if user wants unique-visitor tracking.
-- Aurora background intensity/speed/palette may need tuning after user feedback.
+- User may later request a middle-ground background tweak (dots + softer color glow).
