@@ -6,6 +6,7 @@ export default function About() {
 
   return (
     <section id="about" className="relative py-24">
+      <div className="wash wash-sky" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <p className="section-label">Who I Am</p>
         <h2 className="section-title">About Me</h2>

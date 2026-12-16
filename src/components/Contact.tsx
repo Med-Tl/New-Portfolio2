@@ -43,6 +43,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative py-24">
+      <div className="wash wash-rose" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <p className="section-label">Let's Connect</p>
         <h2 className="section-title">Get In Touch</h2>

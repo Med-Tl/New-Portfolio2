@@ -7,6 +7,7 @@ export default function Certifications() {
 
   return (
     <section id="certifications" className="relative py-24">
+      <div className="wash wash-cyan" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <p className="section-label">Continuous Learning</p>
         <h2 className="section-title">Certifications</h2>

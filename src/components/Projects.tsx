@@ -7,6 +7,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="relative py-24">
+      <div className="wash wash-amber" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <p className="section-label">What I've Built</p>
         <h2 className="section-title">Featured Projects</h2>

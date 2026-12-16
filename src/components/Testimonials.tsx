@@ -197,6 +197,7 @@ export default function Testimonials() {
 
   return (
     <section id="testimonials" className="relative py-24">
+      <div className="wash wash-teal" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>

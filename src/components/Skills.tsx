@@ -112,6 +112,7 @@ export default function Skills() {
 
   return (
     <section id="skills" className="relative py-24">
+      <div className="wash wash-emerald" aria-hidden />
       <div ref={ref} className={`section-shell reveal ${visible ? 'is-visible' : ''}`}>
         <p className="section-label">My Skills</p>
         <h2 className="section-title">Technical Arsenal</h2>
