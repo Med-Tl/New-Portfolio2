@@ -226,6 +226,12 @@ export interface Project {
   description: string;
   tech: string[];
   caseStudy?: boolean;
+  /** Optional detail paragraphs shown in the case study view, keyed by role. */
+  caseStudyDetails?: {
+    challenge: string;
+    approach: string;
+    outcome: string;
+  };
 }
 
 export const projects: Project[] = [
@@ -236,6 +242,14 @@ export const projects: Project[] = [
       'Designed to manage inventory and sales for small businesses. Developed in Java 17 using Maven with a JSP front-end and deployed on Tomcat. Demonstrates full DevOps practices including CI/CD, security scanning, and monitoring.',
     tech: ['Java 17', 'Tomcat', 'Maven', 'JSP', 'Docker'],
     caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'Small businesses need a simple, reliable way to track inventory and sales without expensive software or manual spreadsheets.',
+      approach:
+        'Built a Java 17 application with Maven, a JSP front-end, and Tomcat as the application server, then wrapped it in full DevOps practices: CI/CD automation, security scanning, and monitoring.',
+      outcome:
+        'A production-ready inventory dashboard demonstrating the complete delivery lifecycle — from source code to a monitored, automatically deployed application.',
+    },
   },
   {
     title: 'Secure DevSecOps Pipeline',
@@ -244,6 +258,14 @@ export const projects: Project[] = [
       'Implemented a comprehensive secure CI/CD pipeline. Features include automated deployment to Tomcat 9, SAST analysis with SonarQube, DAST with OWASP ZAP, and full observability using Prometheus and Grafana on Ubuntu VMs.',
     tech: ['Jenkins', 'SonarQube', 'OWASP ZAP', 'Grafana', 'Prometheus'],
     caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'Delivering code fast is not enough — pipelines must catch vulnerabilities before they reach production, and running systems must stay observable.',
+      approach:
+        'Implemented a secure CI/CD pipeline on Ubuntu VMs: automated deployment to Tomcat 9, static analysis with SonarQube (SAST), dynamic scanning with OWASP ZAP (DAST), and full observability with Prometheus and Grafana.',
+      outcome:
+        'Every build is tested, scanned, deployed, and monitored automatically — security and visibility are built into the pipeline, not bolted on afterwards.',
+    },
   },
   {
     title: 'CI/CD Automation for Web Apps',
@@ -273,6 +295,14 @@ export const projects: Project[] = [
       'Built a complete local DevOps pipeline from scratch — CI with Jenkins, Maven, SonarQube, and Docker; CD with ArgoCD, Helm, and Kubernetes. Integrated full observability stack with Prometheus, Grafana, and ELK.',
     tech: ['Jenkins', 'Maven', 'SonarQube', 'Docker', 'ArgoCD', 'Helm', 'Kubernetes', 'Prometheus'],
     caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'Recreate an industry-grade delivery pipeline on local hardware, covering continuous integration, continuous delivery, and observability end to end.',
+      approach:
+        'CI stage: Jenkins orchestrates Maven builds, SonarQube quality gates, and Docker image builds. CD stage: ArgoCD deploys Helm-packaged services to a local Kubernetes cluster. Observability: Prometheus, Grafana, and the ELK stack.',
+      outcome:
+        'A complete from-scratch pipeline where every commit flows through build, quality, containerization, and GitOps delivery to a running Kubernetes cluster with full monitoring.',
+    },
   },
   {
     title: 'WatchLAN – Network Monitoring Tool',
@@ -281,6 +311,14 @@ export const projects: Project[] = [
       'Developed a Python-based FastAPI network monitoring service that scans local subnets and exports metrics to Prometheus, enabling Grafana dashboards for proactive network visibility.',
     tech: ['Python', 'FastAPI', 'Prometheus', 'Grafana', 'Networking'],
     caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'Home and small-office networks have no easy way to answer basic questions: what devices are connected, and is anything misbehaving?',
+      approach:
+        'Developed a Python FastAPI service that scans local subnets and exports device metrics to Prometheus, with Grafana dashboards on top for proactive visibility.',
+      outcome:
+        'Live network dashboards that surface connected devices and network health at a glance, turning an invisible part of the infrastructure into monitored, alertable metrics.',
+    },
   },
   {
     title: 'Sécurité Offensive & Défensive (SOC/SOAR)',
@@ -300,6 +338,14 @@ export const projects: Project[] = [
       'pfSense',
     ],
     caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'Security teams need both sides of the discipline: detecting and responding to threats (defensive) and understanding attacker techniques (offensive).',
+      approach:
+        'Defensive side: SIEM with Wazuh, IDS/IPS with Suricata, SOAR workflow automation with n8n, pfSense firewall, and access hardening. Offensive side: security audits and penetration tests with Kali Linux, Metasploit, and OWASP ZAP against the OWASP Top 10, with CVSS-based severity scoring and brute-force attack simulations.',
+      outcome:
+        'A complete SOC/SOAR practice ground — threats are detected, scored, correlated, and automated into response workflows, validated by real attack simulations.',
+    },
   },
   {
     title: 'CloudSheet App',

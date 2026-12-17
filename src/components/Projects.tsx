@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import { ArrowUpRight, FolderGit2 } from 'lucide-react';
-import { projects } from '@/data/portfolio';
+import { projects, type Project } from '@/data/portfolio';
 import { useReveal } from '@/hooks/useReveal';
+import CaseStudyModal from '@/components/CaseStudyModal';
 
 export default function Projects() {
   const { ref, visible } = useReveal<HTMLDivElement>();
+  const [selected, setSelected] = useState<Project | null>(null);
 
   return (
     <section id="projects" className="relative py-24">
@@ -44,6 +47,7 @@ export default function Projects() {
               {project.caseStudy && (
                 <button
                   type="button"
+                  onClick={() => setSelected(project)}
                   className="mt-6 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-accent-400 transition-all hover:gap-2.5 hover:text-accent-300"
                 >
                   View Case Study <ArrowUpRight size={16} />
@@ -53,6 +57,7 @@ export default function Projects() {
           ))}
         </div>
       </div>
+      {selected && <CaseStudyModal project={selected} onClose={() => setSelected(null)} />}
     </section>
   );
 }
