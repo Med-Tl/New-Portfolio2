@@ -272,7 +272,7 @@ export const projects: Project[] = [
     gallery: [
       { src: '/projects/jenkins.png', label: 'Tomcat security pipeline', alt: 'Jenkins Tomcat security pipeline stage view' },
       { src: '/projects/grafana.png', label: 'Grafana monitoring', alt: 'Grafana infrastructure monitoring dashboard' },
-      { src: '/projects/devops-demo-project.gif', label: 'DevOps pipeline demo', alt: 'Animated DevOps pipeline demonstration' },
+      { src: '/projects/sonarqube.png', label: 'SonarQube quality gate', alt: 'SonarQube quality gate project list' },
     ],
     caseStudyDetails: {
       challenge:
@@ -323,7 +323,7 @@ export const projects: Project[] = [
     caseStudy: true,
     githubUrl: 'https://github.com/Med-Tl/devops-demo-project',
     gallery: [
-      { src: '/projects/sonarqube.png', label: 'SonarQube quality gate', alt: 'SonarQube quality gate project list' },
+      { src: '/projects/devops-demo-project.gif', label: 'DevOps pipeline demo', alt: 'Animated DevOps pipeline demonstration' },
     ],
     caseStudyDetails: {
       challenge:
