@@ -269,6 +269,11 @@ export const projects: Project[] = [
     tech: ['Jenkins', 'SonarQube', 'OWASP ZAP', 'Grafana', 'Prometheus'],
     caseStudy: true,
     githubUrl: 'https://github.com/Med-Tl/easy',
+    gallery: [
+      { src: '/projects/jenkins.png', label: 'Tomcat security pipeline', alt: 'Jenkins Tomcat security pipeline stage view' },
+      { src: '/projects/grafana.png', label: 'Grafana monitoring', alt: 'Grafana infrastructure monitoring dashboard' },
+      { src: '/projects/devops-demo-project.gif', label: 'DevOps pipeline demo', alt: 'Animated DevOps pipeline demonstration' },
+    ],
     caseStudyDetails: {
       challenge:
         'Delivering code fast is not enough — pipelines must catch vulnerabilities before they reach production, and running systems must stay observable.',
@@ -317,6 +322,9 @@ export const projects: Project[] = [
     tech: ['Jenkins', 'Maven', 'SonarQube', 'Docker', 'ArgoCD', 'Helm', 'Kubernetes', 'Prometheus'],
     caseStudy: true,
     githubUrl: 'https://github.com/Med-Tl/devops-demo-project',
+    gallery: [
+      { src: '/projects/sonarqube.png', label: 'SonarQube quality gate', alt: 'SonarQube quality gate project list' },
+    ],
     caseStudyDetails: {
       challenge:
         'Recreate an industry-grade delivery pipeline on local hardware, covering continuous integration, continuous delivery, and observability end to end.',
