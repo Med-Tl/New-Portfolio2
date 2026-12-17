@@ -226,6 +226,8 @@ export interface Project {
   description: string;
   tech: string[];
   caseStudy?: boolean;
+  githubUrl?: string;
+  gallery?: { src: string; label: string; alt: string }[];
   /** Optional detail paragraphs shown in the case study view, keyed by role. */
   caseStudyDetails?: {
     challenge: string;
@@ -242,6 +244,14 @@ export const projects: Project[] = [
       'Designed to manage inventory and sales for small businesses. Developed in Java 17 using Maven with a JSP front-end and deployed on Tomcat. Demonstrates full DevOps practices including CI/CD, security scanning, and monitoring.',
     tech: ['Java 17', 'Tomcat', 'Maven', 'JSP', 'Docker'],
     caseStudy: true,
+    githubUrl: 'https://github.com/Med-Tl/Inventory-Dashboard',
+    gallery: [
+      { src: '/projects/jenkins2.png', label: 'Jenkins pipeline', alt: 'Jenkins inventory dashboard pipeline stages' },
+      { src: '/projects/inv2.png', label: 'Application landing page', alt: 'Inventory application landing page' },
+      { src: '/projects/dashboard2.png', label: 'Inventory dashboard', alt: 'Inventory dashboard with products and sales' },
+      { src: '/projects/sonarqube2.png', label: 'SonarQube analysis', alt: 'SonarQube project analysis dashboard' },
+      { src: '/projects/sales2.png', label: 'Sales management', alt: 'Inventory application sales management screen' },
+    ],
     caseStudyDetails: {
       challenge:
         'Small businesses need a simple, reliable way to track inventory and sales without expensive software or manual spreadsheets.',
@@ -258,6 +268,7 @@ export const projects: Project[] = [
       'Implemented a comprehensive secure CI/CD pipeline. Features include automated deployment to Tomcat 9, SAST analysis with SonarQube, DAST with OWASP ZAP, and full observability using Prometheus and Grafana on Ubuntu VMs.',
     tech: ['Jenkins', 'SonarQube', 'OWASP ZAP', 'Grafana', 'Prometheus'],
     caseStudy: true,
+    githubUrl: 'https://github.com/Med-Tl/easy',
     caseStudyDetails: {
       challenge:
         'Delivering code fast is not enough — pipelines must catch vulnerabilities before they reach production, and running systems must stay observable.',
@@ -273,6 +284,16 @@ export const projects: Project[] = [
     description:
       'Developed a complete CI/CD pipeline for microservices-based web applications. Deployed front-end and back-end services in a Kubernetes cluster, integrated Docker for containerization, and implemented GitLab CI for continuous integration and delivery.',
     tech: ['GitLab CI/CD', 'Docker', 'Kubernetes', 'Helm', 'ArgoCD'],
+    caseStudy: true,
+    githubUrl: 'https://gitlab.com/Med-Tl/pfe-frontend',
+    caseStudyDetails: {
+      challenge:
+        'Microservices need a repeatable delivery process that can build, package, and deploy front-end and back-end services without manual handoffs.',
+      approach:
+        'Created a GitLab CI/CD workflow around Docker images, Kubernetes deployments, Helm packaging, and ArgoCD GitOps synchronization for the application services.',
+      outcome:
+        'A consistent delivery path from commit to Kubernetes, reducing manual deployment work and making releases easier to reproduce and operate.',
+    },
   },
   {
     title: 'Secure Corporate Network Design',
@@ -295,6 +316,7 @@ export const projects: Project[] = [
       'Built a complete local DevOps pipeline from scratch — CI with Jenkins, Maven, SonarQube, and Docker; CD with ArgoCD, Helm, and Kubernetes. Integrated full observability stack with Prometheus, Grafana, and ELK.',
     tech: ['Jenkins', 'Maven', 'SonarQube', 'Docker', 'ArgoCD', 'Helm', 'Kubernetes', 'Prometheus'],
     caseStudy: true,
+    githubUrl: 'https://github.com/Med-Tl/devops-demo-project',
     caseStudyDetails: {
       challenge:
         'Recreate an industry-grade delivery pipeline on local hardware, covering continuous integration, continuous delivery, and observability end to end.',
@@ -311,6 +333,7 @@ export const projects: Project[] = [
       'Developed a Python-based FastAPI network monitoring service that scans local subnets and exports metrics to Prometheus, enabling Grafana dashboards for proactive network visibility.',
     tech: ['Python', 'FastAPI', 'Prometheus', 'Grafana', 'Networking'],
     caseStudy: true,
+    githubUrl: 'https://github.com/Med-Tl/WatchLAN',
     caseStudyDetails: {
       challenge:
         'Home and small-office networks have no easy way to answer basic questions: what devices are connected, and is anything misbehaving?',

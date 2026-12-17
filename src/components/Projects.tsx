@@ -44,15 +44,13 @@ export default function Projects() {
                 ))}
               </div>
 
-              {project.caseStudy && (
-                <button
-                  type="button"
-                  onClick={() => setSelected(project)}
-                  className="mt-6 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-accent-400 transition-all hover:gap-2.5 hover:text-accent-300"
-                >
-                  View Case Study <ArrowUpRight size={16} />
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={() => setSelected(project)}
+                className="mt-6 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-accent-400 transition-all hover:gap-2.5 hover:text-accent-300"
+              >
+                {project.caseStudy ? 'View Case Study' : 'View Project Details'} <ArrowUpRight size={16} />
+              </button>
             </article>
           ))}
         </div>
