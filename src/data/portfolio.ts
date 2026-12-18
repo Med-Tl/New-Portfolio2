@@ -379,6 +379,37 @@ export const projects: Project[] = [
     },
   },
   {
+    title: 'Kubernetes Microservices Platform (PFE)',
+    context: 'MTNIMA — Mauritanie',
+    description:
+      'Designed and deployed a production-ready Kubernetes platform for the Mauritanian Ministry of Digital Transformation. 3-tier microservices architecture (React frontend, Python Flask API, PostgreSQL 15) fully containerized with Docker multi-stage builds and orchestrated on a Highly Available Kubernetes cluster. CI/CD pipeline automates build, Trivy security scan, Kubernetes deployment, and cluster report on every commit.',
+    tech: [
+      'Kubernetes (HA)',
+      'Docker',
+      'GitLab CI/CD',
+      'Python Flask',
+      'React 18',
+      'PostgreSQL 15',
+      'Helm',
+      'Prometheus',
+      'Grafana',
+      'cAdvisor',
+      'Node Exporter',
+      'NGINX Ingress',
+      'Calico CNI',
+      'Trivy',
+    ],
+    caseStudy: true,
+    caseStudyDetails: {
+      challenge:
+        'The Ministry\'s existing infrastructure relied on manual deployments with no CI/CD, no high availability, and no monitoring — creating risks of downtime, slow releases, and undetected vulnerabilities before production.',
+      approach:
+        'Built a Highly Available Kubernetes cluster (kubeadm, Calico CNI). Containerized a 3-tier microservices app (React + Flask + PostgreSQL) with Docker multi-stage Dockerfiles and Helm charts. Set up GitLab CI/CD with 4 automated stages: build Docker images → Trivy security scan → Kubernetes deploy → cluster status report. Full observability stack: Prometheus + Grafana + Node Exporter + cAdvisor, all orchestrated via Docker Compose. Used NGINX Ingress Controller and Kubernetes RBAC Secrets for secure access.',
+      outcome:
+        'A validated, near-production Kubernetes platform: every commit automatically builds, scans for vulnerabilities, deploys to the cluster, and reports pod/service status. Load tests confirmed scalability; HA tests confirmed auto-healing. The Ministry received a fully documented, maintainable DevOps infrastructure.',
+    },
+  },
+  {
     title: 'CloudSheet App',
     context: 'Private Project',
     description:
